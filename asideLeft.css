@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+/* aside */
+body {
+  background-color: #f0f2f5;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.sidebar {
+  width: 260px;
+  background-color: #FDF9ED;
+  height: 870px;
+  padding: 30px 20px;
+  box-sizing: border-box;
+  box-shadow: 2px 0 10px rgba(0,0,0,0.05);
+}
+
+/* Logo stili */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 40px;
+  padding-left: 10px;
+}
+
+.logo-icon {
+  width: 35px;
+  height: 35px;
+}
+
+.logo-text {
+  font-size: 24px;
+  font-weight: 192px;
+  color: #935253;
+  
+}
+
+/* Navigatsiya elementlari */
+.nav-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 120px;
+}
+.nav-list p {
+    color: #935253;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  padding: 12px 15px;
+  border-radius: 15px;
+  
+  color: #888;
+  transition: all 0.3s ease;
+  position: relative;
+}
+.nav-item i {
+   
+}
+.nav-item .icon {
+  font-size: 20px;
+  margin-right: 25px;
+  width: 25px;
+  text-align: center;
+
+}
+
+.nav-item .text {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+/* Faol menyu stili (Healthy Menu) */
+.nav-item.active {
+
+}
+
+.nav-item.active .text {
+  font-weight: 600;
+}
+
+/* Badge (Xabarlar soni) */
+.badge {
+  background-color: #ff9f43;
+  color: white;
+  font-size: 11px;
+  padding: 2px 6px;
+  border-radius: 50%;
+  margin-left: auto;
+}
+
+/* Meal Plan yonidagi strelka */
+.arrow {
+  margin-left: auto;
+  font-size: 12px;
+  color: #bbb;
+}
+/* header */
+.main-content {
+    padding: 40px;
+    
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.btn-add {
+    background: #c1e06d;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 12px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.btns {
+    padding: 12px 59px;
+    border-radius: 14px;
+    background-color:#935253;
+    border:none;
+}
+.help-center {
+  height: 200px;
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+}
+
