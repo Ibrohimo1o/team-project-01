@@ -1,0 +1,88 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.headerMain {
+    display: flex;
+    flex-direction: row;
+    background-color: white;
+}
+.headerBtns1 {
+    border-radius: 12px;
+    padding: 10px 22px;
+    background-color: #935253;
+    color: white;
+    border: none;
+    margin-left: 200px;
+    margin-bottom: 20px;
+}
+.MenuWrapper {
+    margin-top: 20px;
+    margin-left: 20px;
+    margin-right: 20px;
+    background-color: white;
+}
+.Menu {
+    border-radius: 12px;
+    padding: 6px 8px;
+    background-color: #F7F4E5;
+    color: #935253;
+    border: none;
+    margin-left: 30px;
+    margin-bottom: 20px;
+}
+.Donut h4 {
+    opacity: 30%;
+}
+.Vanilla h4 {
+    opacity: 30%;
+}
+.Caramel h4 {
+    opacity: 30%;
+}
+.Donut {
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+    padding: 10px;
+    border-radius: 12px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.Vanilla {
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+    padding: 10px;
+    border-radius: 12px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.Caramel {
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+    padding: 10px;
+    border-radius: 12px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.FoodWrapper {
+    display: flex;
+    justify-content: space-between;
+}
+.Info span {
+    color: #935253;
+}
+.Info {
+    margin-top: 10px;
+    display: inline;
+}
+.Image {
+    margin-top: 20px;
+    margin-left: 70px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.imager1 {
+    border-radius: 6px;
+}
